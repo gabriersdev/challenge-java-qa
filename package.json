@@ -1,0 +1,14 @@
+{
+  "name": "challenge-java-qa-pdf",
+  "version": "1.0.0",
+  "description": "Gerador de PDF a partir de arquivos Markdown",
+  "main": "generate-pdfs.js",
+  "scripts": {
+    "build:pdf": "node generate-pdfs.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "md-to-pdf": "^5.2.4"
+  }
+}
